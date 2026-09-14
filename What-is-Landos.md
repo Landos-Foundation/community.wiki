@@ -96,12 +96,12 @@ If you want to follow along, contribute ideas, or help build it — you are in t
 
 ## Keep Reading
 
-- [[The-Problem-with-Land-Registries|The Problem With Land Registries]] — Why existing land registries fail the people who need them most, and the scale of the problem worldwide.
-- [[The-People-Landos-Exists-For|The People Landos Exists For]] — The farmer, the woman in the informal settlement, the indigenous community. Who this is actually built for.
-- [[People-First-a-Pillar-of-Landos|People First: A Pillar of Landos]] — Why every decision in Landos begins with the person with the least power, the least technology, and the least resources.
-- [[What-Happens-When-You-Register|What Happens When You Register]] — A step-by-step walkthrough of what registering land on Landos actually looks like.
-- [[How-Your-Neighbors-Protect-Your-Land|How Your Neighbors Protect Your Land]] — Why community knowledge is a form of proof, and how it is encoded into the protocol.
-- [[Land-Witness|What Is a Land Witness?]] — The neutral third party who can certify a claim when no neighbors are available to vouch for it.
+- [[The Problem With Land Registries|The-Problem-with-Land-Registries]] — Why existing land registries fail the people who need them most, and the scale of the problem worldwide.
+- [[The People Landos Exists For|The-People-Landos-Exists-For]] — The farmer, the woman in the informal settlement, the indigenous community. Who this is actually built for.
+- [[People First: A Pillar of Landos|People-First-a-Pillar-of-Landos]] — Why every decision in Landos begins with the person with the least power, the least technology, and the least resources.
+- [[What Happens When You Register|What-Happens-When-You-Register]] — A step-by-step walkthrough of what registering land on Landos actually looks like.
+- [[How Your Neighbors Protect Your Land|How-Your-Neighbors-Protect-Your-Land]] — Why community knowledge is a form of proof, and how it is encoded into the protocol.
+- [[What Is a Land Witness?|Land-Witness]] — The neutral third party who can certify a claim when no neighbors are available to vouch for it.
 - [Project Phases](https://github.com/Landos-Foundation/community/blob/main/docs/phases/README.md) — Where Landos is right now, and what has to happen before it, in order.
 - [Paper Testnet](https://github.com/Landos-Foundation/community/blob/main/testnet/README.md) — Try out a practice land claim by hand, following the real design rules before the real chain exists.
 - [Provisional Governance](https://github.com/Landos-Foundation/community/blob/main/governance/README.md) — How members propose and vote on decisions before the real on-chain governance exists.

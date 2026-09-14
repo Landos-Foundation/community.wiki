@@ -14,31 +14,31 @@ Plain-language writing for anyone who wants to understand what Landos is buildin
 
 ## Start Here
 
-- [[What-is-Landos|What is Landos?]] — The problem Landos solves and the idea behind it. Start here if you're new to the project.
+- [[What is Landos?|What-is-Landos]] — The problem Landos solves and the idea behind it. Start here if you're new to the project.
 
 ---
 
 ## The Problem
 
-- [[The-Problem-with-Land-Registries|The Problem With Land Registries]] — Why existing land registries fail the people who need them most, and the scale of the problem worldwide.
-- [[The-People-Landos-Exists-For|The People Landos Exists For]] — The farmer, the woman in the informal settlement, the indigenous community. Who this is actually built for.
-- [[Why-Every-Land-Project-Failed|Why Every Land Project Before Landos Failed]] — Honduras, Georgia, Sweden, Ghana, the World Bank. What they tried, why they failed, and what Landos does differently.
+- [[The Problem With Land Registries|The-Problem-with-Land-Registries]] — Why existing land registries fail the people who need them most, and the scale of the problem worldwide.
+- [[The People Landos Exists For|The-People-Landos-Exists-For]] — The farmer, the woman in the informal settlement, the indigenous community. Who this is actually built for.
+- [[Why Every Land Project Before Landos Failed|Why-Every-Land-Project-Failed]] — Honduras, Georgia, Sweden, Ghana, the World Bank. What they tried, why they failed, and what Landos does differently.
 
 ---
 
 ## The Foundations
 
-- [[People-First-a-Pillar-of-Landos|People First: A Pillar of Landos]] — Why every decision in Landos begins with the person with the least power, the least technology, and the least resources.
-- [[Hernando-de-Soto-a-Pillar-of-Landos|Hernando de Soto: A Pillar of Landos]] — The economist who proved that the absence of land records traps people in poverty — and why his diagnosis is at the heart of Landos.
-- [[Bitcoin-a-Pillar-of-Landos|Bitcoin: A Pillar of Landos]] — What Bitcoin proved about records without institutions, and why it is Landos's trust anchor.
+- [[People First: A Pillar of Landos|People-First-a-Pillar-of-Landos]] — Why every decision in Landos begins with the person with the least power, the least technology, and the least resources.
+- [[Hernando de Soto: A Pillar of Landos|Hernando-de-Soto-a-Pillar-of-Landos]] — The economist who proved that the absence of land records traps people in poverty — and why his diagnosis is at the heart of Landos.
+- [[Bitcoin: A Pillar of Landos|Bitcoin-a-Pillar-of-Landos]] — What Bitcoin proved about records without institutions, and why it is Landos's trust anchor.
 
 ---
 
 ## How It Works
 
-- [[What-Happens-When-You-Register|What Happens When You Register]] — A step-by-step walkthrough of what registering land on Landos actually looks like.
-- [[How-Your-Neighbors-Protect-Your-Land|How Your Neighbors Protect Your Land]] — Why community knowledge is a form of proof, and how it is encoded into the protocol.
-- [[Why-No-One-Controls-Landos|Why No One Controls Landos]] — How the system is designed so that no government, company, or individual can alter or shut it down.
+- [[What Happens When You Register|What-Happens-When-You-Register]] — A step-by-step walkthrough of what registering land on Landos actually looks like.
+- [[How Your Neighbors Protect Your Land|How-Your-Neighbors-Protect-Your-Land]] — Why community knowledge is a form of proof, and how it is encoded into the protocol.
+- [[Why No One Controls Landos|Why-No-One-Controls-Landos]] — How the system is designed so that no government, company, or individual can alter or shut it down.
 
 ---
 
@@ -46,20 +46,20 @@ Plain-language writing for anyone who wants to understand what Landos is buildin
 
 Plain-language explanations of individual mechanisms in the protocol, for anyone who wants to go deeper on one specific piece. This section grows as more concepts get written up.
 
-- [[Land-Witness|What Is a Land Witness?]] — The neutral third party who can certify a claim when no neighbors are available to vouch for it, and why that isn't a backdoor.
-- [[Disputed-Territories|What Happens to Land in a War Zone?]] — How Landos freezes existing claims and blocks new ones from taking hold when a region becomes a conflict zone, so instability can't be used to steal land.
+- [[What Is a Land Witness?|Land-Witness]] — The neutral third party who can certify a claim when no neighbors are available to vouch for it, and why that isn't a backdoor.
+- [[What Happens to Land in a War Zone?|Disputed-Territories]] — How Landos freezes existing claims and blocks new ones from taking hold when a region becomes a conflict zone, so instability can't be used to steal land.
 
 ---
 
 ## User Perspective
 
-- [[The-Woman-With-Land|The Woman With Land]] — The seven questions a real landowner would ask before trusting this system — and honest answers to each one.
+- [[The Woman With Land|The-Woman-With-Land]] — The seven questions a real landowner would ask before trusting this system — and honest answers to each one.
 
 ---
 
 ## Letters
 
-- [[Letter-to-Ghana|A Letter to the People of Ghana]] — Why Ghana matters to what we're building, and what we're asking of the people there.
+- [[A Letter to the People of Ghana|Letter-to-Ghana]] — Why Ghana matters to what we're building, and what we're asking of the people there.
 
 ---
 
