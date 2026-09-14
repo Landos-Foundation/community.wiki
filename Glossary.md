@@ -1,6 +1,6 @@
 # Glossary
 
-One line per term, alphabetical. For the full explanation behind any of these, see the [design document](https://github.com/Landos-Foundation/community/blob/main/whitepaper/landos-whitepaper-v0.1.2.md) or the relevant [plain-language doc](https://github.com/Landos-Foundation/community/tree/main/docs).
+One line per term, alphabetical. For the full explanation behind any of these, see the [design document](https://github.com/Landos-Foundation/community/blob/main/whitepaper/landos-whitepaper-v0.1.2.md) or the relevant page on this [[Home|wiki]].
 
 **AR Boundary Walking** — One of the five validation mechanisms: a physical walk around a parcel's boundary using a phone camera overlay, witnessed by 2 independent validators.
 
@@ -14,7 +14,7 @@ One line per term, alphabetical. For the full explanation behind any of these, s
 
 **Confirmation Depth** — How long a claim has held Confirmed status with no successful challenge. The deeper the confirmation, the harder the claim is to overturn — the same way a long clean title history works in traditional law.
 
-**Conflict Zone** — A geographic area designated through governance during Disputed Territories handling. Freezes pre-existing Confirmed claims, holds new updates as Protected Pending, and quarantines claims with no pre-conflict history. See the [Disputed Territories doc](https://github.com/Landos-Foundation/community/blob/main/docs/disputed-territories.md).
+**Conflict Zone** — A geographic area designated through governance during Disputed Territories handling. Freezes pre-existing Confirmed claims, holds new updates as Protected Pending, and quarantines claims with no pre-conflict history. See [[Disputed-Territories|What Happens to Land in a War Zone?]].
 
 **Delegated Vouching** — One of the five validation mechanisms: on-chain, revocable delegation of vouching authority to a trusted party.
 
@@ -34,7 +34,7 @@ One line per term, alphabetical. For the full explanation behind any of these, s
 
 **Land Record NFT (Deed)** — The user-facing ownership token for a specific Parcel Record. What most people mean when they say "the deed."
 
-**Land Witness** — A neutral third party with no stake in a claim's outcome who certifies it — the closest thing Landos has to a notary, except the certification is permanent and on-chain. See the [Land Witness doc](https://github.com/Landos-Foundation/community/blob/main/docs/land-witness.md).
+**Land Witness** — A neutral third party with no stake in a claim's outcome who certifies it — the closest thing Landos has to a notary, except the certification is permanent and on-chain. See [[Land-Witness|What Is a Land Witness?]].
 
 **LOS (Landos Equity Token)** — The fungible economic token. Not tied to any specific parcel — the "land REIT" layer, capped at 1,489,000,000, no pre-mine, all earned through participation.
 
@@ -68,4 +68,4 @@ One line per term, alphabetical. For the full explanation behind any of these, s
 
 ---
 
-*Part of the [Landos wiki](Home). See [[Quick Reference]] for tables and numbers, or the [main repo](https://github.com/Landos-Foundation/community) for the full docs.*
+*Part of the [Landos wiki](Home). See [[Quick Reference]] for tables and numbers, or the [main repo](https://github.com/Landos-Foundation/community) for governance, the paper testnet, and the whitepaper.*
